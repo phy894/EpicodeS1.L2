@@ -1,0 +1,97 @@
+1. 128.1.6.5 /12
+2. 200.1.2.3 /24
+3. 192.192.1.1 /22
+4. 126.5.4.3 /9
+5. 200.1.9.8 /24
+6. 172.16.0.4 /16
+
+
+Elementi da analizzare e :
+-IP Network
+-IP Gateway 
+-IP Broadcast
+-Quantità di ottetti per gli host
+-Quantità e specificazione degli ottetti per la network
+
+______________________________________________
+
+1. 128.1.6.5 /12
+
+Subnet Mask = 11111111.11110000.00000000.00000000 = 255.240.0.0
+Ip Binario  = 10000000.00000001.00000110.00000101 -->
+
+-->nel secondo ottetto vengono separati i bit di rete e bit dedicati agli host, portando tutti i bit host a 0 si otterrà l'ip network rifacendo la conversione
+
+Ip Network  = 128.0.0.0
+Ip Gateway  = 128.0.0.1
+Ip Broadcast  = 128.15.255.255 --> 
+
+--> perché per il broadcast serve che tutti i bit host siano a 1, quando l'ottetto è misto i bit di network rimane invariato mentre vanno convertiti i bit degli host in 1, in questo caso ti ritrovi secondo ottetto dell'ip = 00000001 e diventa 00001111 (i primi 4 bit dell'ottetto non si toccano perché sono del network) che in decimale diventa 15.
+
+Quantità di ottetti per gli host  = 2,5 (20 bit per gli host)
+Quantità e specificazione degli ottetti per la network  = 1,5 (12 bit per il network)
+
+______________________________________________
+
+2. 200.1.2.3 /24 
+
+Subnet Mask = 11111111.11111111.11111111.00000000 = 255.255.255.0 
+Ip Binario  = 11001000.00000001.00000010.00000011 
+
+Ip Network = 200.1.2.0
+Gateway = 200.1.2.1
+Broadcast = 200.1.2.255
+Quantità di ottetti per host = 1 (8 bit per gli host)
+Quantità e specificazione degli ottetti per la network = 3 (24 bit per il network)
+
+______________________________________________
+
+3. 192.192.1.1 /22
+
+Subnet Mask = 11111111.11111111.11111100.00000000 = 255.255.252.000
+Ip Binario  = 11000000.11000000.00000001.00000001 
+
+Ip Network  = 192.192.0.0
+Ip Gateway  = 192.192.0.1
+Broadcast  = 192.192.3.255
+Quantità di ottetti per host = 1,2 (10 bit per gli host)
+Quantità e specificazione degli ottetti per la network = 2,8 (22 bit per il network)
+
+______________________________________________
+
+4. 126.5.4.3 /9
+
+Subnet Mask = 11111111.10000000.00000000.00000000 = 255.128.0.0
+Ip Binario  = 01111110.00000101.00000100.00000011 
+
+Ip Network  = 126.0.0.0
+Ip Gateway  = 126.0.0.1
+Broadcast  = 126.127.255.255
+Quantità di ottetti per host = 2,9 (23 bit per gli host)
+Quantità e specificazione degli ottetti per la network = 1,1 (9 bit per il network)
+
+______________________________________________
+
+5. 200.1.9.8 /24
+
+Subnet Mask = 11111111.11111111.11111111.00000000 = 255.255.255.0
+Ip Binario  = 11001000.00000001.00001001.00001000
+
+Ip Network  = 200.1.9.0
+Ip Gateway  = 200.1.9.1
+Broadcast  = 200.1.9.255
+Quantità di ottetti per host = 1 (8 bit per gli host)
+Quantità e specificazione degli ottetti per la network = 3 (24 bit per il network)
+
+______________________________________________
+
+6. 172.16.0.4 /16
+
+Subnet Mask = 11111111.11111111.00000000.00000000 = 255.255.0.0
+Ip Binario  = 10101100.00010000.00000000.00000100
+
+Ip Network  = 172.16.0.0
+Ip Gateway  = 172.16.0.1
+Broadcast  = 172.16.255.255
+Quantità di ottetti per host = 2 (16 bit per gli host)
+Quantità e specificazione degli ottetti per la network = 2 (16 bit per il network)
